@@ -1,0 +1,42 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Temp & cache
+*.pidb
+*.svclog
+*.pdb
+*.cache
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Dotnet specific
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Other
+*.dbmdl
+*.bak
+*.tmp
+*.swp
